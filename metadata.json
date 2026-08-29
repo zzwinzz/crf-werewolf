@@ -1,0 +1,8 @@
+{
+  "name": "Remix Werewolf Voice Moderator",
+  "description": "เว็บแอปดำเนินเกมมนุษย์หมาป่า (Werewolf) แบบออฟไลน์ พร้อมระบบเสียงผู้ดำเนินเกมภาษาไทยและเสียงประกอบบรรยากาศสมจริง",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
